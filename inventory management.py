@@ -9,7 +9,10 @@ while True:
     item=input("What do you want:")
     if item=='done':
       print("Generate bill")
-      print(cart_items,cart_qnty,cart_price)
+      for i in zip(cart_items,cart_qnty,cart_price):
+        print(i)
+      print('='*40)
+      print('Total', ' '*10,sum(cart_price))
       break
     if item in veg:
       qnt=float(input("How many kgs do you want"))
