@@ -10,7 +10,7 @@ while True:
     if item=='done':
       print("Generate bill")
       for i in zip(cart_items,cart_qnty,cart_price):
-        print(i)
+        print(f'{i[0]: <10} {i[1]: <5} {i[2]: <5}')
       print('='*40)
       print('Total', ' '*10,sum(cart_price))
       break
