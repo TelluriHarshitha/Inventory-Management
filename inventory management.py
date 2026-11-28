@@ -8,12 +8,13 @@ while True:
   while True: 
     item=input("What do you want:")
     if item=='done':
-      print("Generate bill")
-      for i in zip(cart_items,cart_qnty,cart_price):
-        print(f'{i[0]: <10} {i[1]: <5} {i[2]: <5}')
-      print('='*40)
-      print('Total', ' '*10,sum(cart_price))
-      break
+      if len(cart_items)>0:
+        print("Generate bill")
+        for i in zip(cart_items,cart_qnty,cart_price):
+          print(f'{i[0]: <10} {i[1]: <5} {i[2]: <5}')
+        print('='*40)
+        print('Total', ' '*10,sum(cart_price))
+        break
     if item in veg:
       qnt=float(input("How many kgs do you want"))
       i=veg.index(item)
