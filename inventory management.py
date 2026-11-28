@@ -14,7 +14,7 @@ while True:
           print(f'{i[0]: <10} {i[1]: <5} {i[2]: <5}')
         print('='*40)
         print('Total', ' '*10,sum(cart_price))
-        break
+      break
     if item in veg:
       qnt=float(input("How many kgs do you want"))
       i=veg.index(item)
