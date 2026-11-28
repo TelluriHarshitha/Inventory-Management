@@ -5,7 +5,7 @@ while True:
   cart_items=[]
   cart_qnty=[]
   cart_price=[]
-  while True: 
+  while True:
     item=input("What do you want:")
     if item=='done':
       if len(cart_items)>0:
@@ -23,9 +23,9 @@ while True:
       else:
         cart_items.append(item)
         cart_qnty.append(qnt)
+        amount=qnt*price[i]
         cart_price.append(amount)
         Quantity[i]=Quantity[i]-qnt
-        amount=qnt*price[i]
         print(item,"is added to cart")
     else:
       print("Item is not available")
